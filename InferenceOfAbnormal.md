@@ -1,4 +1,4 @@
-1.  summary How inference of abnormality works
+#  summary How inference of abnormality works
 
 Introduction
 ============
@@ -8,7 +8,7 @@ added when the quality class in the definition is neutral.
 
 However, we still need to be able to infer
 
-`* Hyoplasia of right ventricle SubClassOf Abnormality of right ventricle`
+ * Hyoplasia of right ventricle SubClassOf Abnormality of right ventricle
 
 Because the latter class definition includes qualifier some abnormal,
 the SubClassOf axiom will not be entailed unless the qualifier is
@@ -22,28 +22,14 @@ etc are inferred to be qualifier some abnormal.
 
 We do this with an exiom in imports/extra.owl
 
-`* 'deviation(from normal)' SubClassOf qualifier some abnormal`
+ * 'deviation(from normal)' SubClassOf qualifier some abnormal
 
 Anything under 'increased', 'decreased' etc in PATO is pre-reasoned in
 PATO to be here.
 
-See the following explanation:
-
-<http://phenotype-ontologies.googlecode.com/svn/trunk/doc/images/has-qualifier-inference.png>
 
 Limitations
 ===========
 
 For this strategy to work it requires the PATO classes themselves to be
 classified under deviation from normal. This may not always be the case
-
-Notes
-=====
-
-Do not be distracted by the fact the has-qualifier relation is named
-has-component at the moment
-
-<https://code.google.com/p/phenotype-ontologies/issues/detail?id=45>
-
-Notes
-=====
