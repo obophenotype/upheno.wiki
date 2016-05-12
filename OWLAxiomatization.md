@@ -12,8 +12,8 @@ can be found in:
 
 C J Mungall, Georgios Gkoutos, Cynthia Smith, Melissa Haendel, Suzanna
 Lewis, Michael Ashburner (2010) [Integrating phenotype ontologies across
-multiple species](http://genomebiology.com/2010/11/1/R2) \_Genome
-Biology 11 (1)\_
+multiple species](http://genomebiology.com/2010/11/1/R2) _Genome
+Biology 11 (1)
 
 The essence of the axiomatization is that a subset of phenotypes are
 assigned equivalence axioms to a class expression whose signature
@@ -32,7 +32,7 @@ With variants on this pattern for more complex phenotypes that do not
 fit a simple EQ pattern.
 
 This differs from the original pattern in that we enclose all
-descriptions in a "has\_part" expression. This is to be consistent with
+descriptions in a "has_part" expression. This is to be consistent with
 phenotype ontologies in which the subclass hierarchy does not follow the
 PATO hierarchy
 
