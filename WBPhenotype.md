@@ -16,5 +16,4 @@ directory on this site.
  * [http://purl.obolibrary.org/obo/wbphenotype.owl](http://purl.obolibrary.org/obo/wbphenotype.owl) - direct conversion of WormBase-supplied obo file
  * [http://purl.obolibrary.org/obo/wbphenotype/wbphenotype-importer.owl](http://purl.obolibrary.org/obo/wbphenotype/wbphenotype-importer.owl) - imports additional axioms.
 
-The structure roughly follows that of the [MP]. The worm anatomy is
-used.
+The structure roughly follows that of the [MP]. The worm anatomy is used.
