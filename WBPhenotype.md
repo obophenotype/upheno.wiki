@@ -10,7 +10,7 @@ OWL Axiomatization
 ==================
 
 The OWL axioms for WBPhenotype are in the
-[src/ontology/wbphenotype](http://phenotype-ontologies.googlecode.com/svn/trunk/src/ontology/wbphenotype/)
+[/wbphenotype](https://github.com/obophenotype/upheno/blob/master/wbphenotype)
 directory on this site.
 
  * [http://purl.obolibrary.org/obo/wbphenotype.owl](http://purl.obolibrary.org/obo/wbphenotype.owl) - direct conversion of WormBase-supplied obo file
