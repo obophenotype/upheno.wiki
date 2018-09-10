@@ -15,6 +15,8 @@ While EQ patterns are now wide-spread in the phenotype community, their developm
 | [WormBase Phenotype Ontology](https://github.com/obophenotype/upheno/tree/master/wbphenotype) (WBPHENO) |  Chris Grove | . | IN | 
 | [Drosophila Phenotype Ontology](https://github.com/FlyBase/flybase-controlled-vocabulary) (DPO) | David Osumi-Sutherland, Clare Pilgrim | . | IN | 
 | [Cellular Microscopy Phenotype Ontology](https://github.com/EBISPOT/CMPO) (CMPO) | Simon Jupp | . | TBD | 
+| [Planarian Phenotype Ontology
+](https://github.com/srobb1/planarian-phenotype-ontology) (PLANP) | Sofia Robb | . | TBD | 
 | [Fission Yeast Phenotype Ontology](https://github.com/pombase/fypo) (FYPO) |   | . | TBD | 
 
 # Joining
