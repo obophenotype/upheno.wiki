@@ -12,8 +12,8 @@ typically be for absence.
 Background
 ==========
 
-* [Absence_Phenotypes_in_OWL](http://phenoscape.org/wiki/Absence_Phenotypes_in_OWL) (Phenoscape Wiki)
-* (outdated) material on the old [PATO wiki](http://obofoundry.org/wiki/index.php/PATO:Revised_2008#Absence_and_counting
+* [Absence Phenotypes in OWL](http://phenoscape.org/wiki/Absence_Phenotypes_in_OWL) (Phenoscape Wiki)
+* (outdated) [material on the old PATO wiki](http://obofoundry.org/wiki/index.php/PATO:Revised_2008#Absence_and_counting)
 
 Details
 =======
