@@ -13,6 +13,7 @@ Background
 ==========
 
 * [Absence Phenotypes in OWL](http://phenoscape.org/wiki/Absence_Phenotypes_in_OWL) (Phenoscape Wiki)
+* Balhoff _et al_ (2014), Presence-absence reasoning for evolutionary phenotypes. [arXiv:1410.3862](https://arxiv.org/abs/1410.3862) [cs.AI]
 * (outdated) [material on the old PATO wiki](http://obofoundry.org/wiki/index.php/PATO:Revised_2008#Absence_and_counting)
 
 Details
