@@ -16,9 +16,9 @@ While EQ patterns are now wide-spread in the phenotype community, their developm
 | [Drosophila Phenotype Ontology](https://github.com/FlyBase/flybase-controlled-vocabulary) (DPO) | David Osumi-Sutherland, Clare Pilgrim | . | IN | 
 | [Cellular Microscopy Phenotype Ontology](https://github.com/EBISPOT/CMPO) (CMPO) | Simon Jupp | . | TBD | 
 | [Planarian Phenotype Ontology](https://github.com/srobb1/planarian-phenotype-ontology) (PLANP) | Sofia Robb | . | IN | 
-| [Fission Yeast Phenotype Ontology](https://github.com/pombase/fypo) (FYPO) |   | . | TBD | 
-| [Plant Trait Ontology](https://github.com/Planteome/plant-trait-ontology) (TO) |   | . | IN | 
-| [Ascomycete Phenotype Ontology](https://github.com/obophenotype/ascomycete-phenotype-ontology) (FYPO) |   | . | TBD | 
+| [Fission Yeast Phenotype Ontology](https://github.com/pombase/fypo) (FYPO) | Midori A. Harris, Valerie Wood | . | TBD | 
+| [Plant Trait Ontology](https://github.com/Planteome/plant-trait-ontology) (TO) | Laurel Cooper*, Marie-Angélique Laporte, Pankaj Jaiswal | . | IN | 
+| [Ascomycete Phenotype Ontology](https://github.com/obophenotype/ascomycete-phenotype-ontology) (FYPO) | Stacia Engel | . | TBD | 
 
 # Joining
 
