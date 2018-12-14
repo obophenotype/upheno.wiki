@@ -8,15 +8,17 @@ While EQ patterns are now wide-spread in the phenotype community, their developm
 
 | Ontology | People | Involved Groups | Status |
 |----------|--------|-----------------|-----------------|
-| [Zebrafish Phenotype Ontology](https://github.com/obophenotype/zebrafish-phenotype-ontology-build) (ZP) |  Yvonne Bradford | ZFIN | IN |
-| Xenopus Phenotype Ontology (XPO) |  Erik Segerdell |  | IN | 
+| [Zebrafish Phenotype Ontology](https://github.com/obophenotype/zebrafish-phenotype-ontology) (ZP) |  Yvonne Bradford | ZFIN | IN |
+| [Xenopus Phenotype Ontology](https://github.com/obophenotype/xenopus-phenotype-ontology) (XPO) |  Erik Segerdell |  | IN | 
 | [Human Phenotype Ontology](https://github.com/obophenotype/human-phenotype-ontology) (HP) |  Peter Robinson, Sebastian Koehler, Leigh Carmody | Monarch Initiative | IN | 
 | [Mammalian Phenotype Ontology](https://github.com/obophenotype/mammalian-phenotype-ontology) (MP) |  Sue Bello | . | IN | 
-| [WormBase Phenotype Ontology](https://github.com/obophenotype/upheno/tree/master/wbphenotype) (WBPHENO) |  Chris Grove | . | IN | 
+| [C. elegans Phenotype Ontology](https://github.com/obophenotype/c-elegans-phenotype-ontology) (WBPheno) |  Chris Grove | . | IN | 
 | [Drosophila Phenotype Ontology](https://github.com/FlyBase/flybase-controlled-vocabulary) (DPO) | David Osumi-Sutherland, Clare Pilgrim | . | IN | 
 | [Cellular Microscopy Phenotype Ontology](https://github.com/EBISPOT/CMPO) (CMPO) | Simon Jupp | . | TBD | 
-| [Planarian Phenotype Ontology](https://github.com/srobb1/planarian-phenotype-ontology) (PLANP) | Sofia Robb | . | TBD | 
+| [Planarian Phenotype Ontology](https://github.com/srobb1/planarian-phenotype-ontology) (PLANP) | Sofia Robb | . | IN | 
 | [Fission Yeast Phenotype Ontology](https://github.com/pombase/fypo) (FYPO) |   | . | TBD | 
+| [Plant Trait Ontology](https://github.com/Planteome/plant-trait-ontology) (TO) |   | . | IN | 
+| [Ascomycete Phenotype Ontology](https://github.com/obophenotype/ascomycete-phenotype-ontology) (FYPO) |   | . | TBD | 
 
 # Joining
 
