@@ -15,7 +15,7 @@ While EQ patterns are now wide-spread in the phenotype community, their developm
 | [C. elegans Phenotype Ontology](https://github.com/obophenotype/c-elegans-phenotype-ontology) (WBPheno) |  Chris Grove | WormBase | IN | 
 | [Drosophila Phenotype Ontology](https://github.com/FlyBase/flybase-controlled-vocabulary) (DPO) | David Osumi-Sutherland, Clare Pilgrim | FlyBase | IN | 
 | [Cellular Microscopy Phenotype Ontology](https://github.com/EBISPOT/CMPO) (CMPO) | Simon Jupp | Samples, Phenotypes and Ontologies, EMBL-EBI | IN | 
-| [Planarian Phenotype Ontology](https://github.com/srobb1/planarian-phenotype-ontology) (PLANP) | Sofia Robb | Stowers Institute for Medical Research | IN | 
+| [Planarian Phenotype Ontology](https://github.com/obophenotype/planarian-phenotype-ontology) (PLANP) | Sofia Robb | Stowers Institute for Medical Research | IN | 
 | [Fission Yeast Phenotype Ontology](https://github.com/pombase/fypo) (FYPO) | Midori A. Harris, Valerie Wood | PomBase | IN | 
 | [Plant Trait Ontology](https://github.com/Planteome/plant-trait-ontology) (TO) | Laurel Cooper*, Marie-Angélique Laporte, Pankaj Jaiswal | Planteome, Bioversity | IN | 
 | [Ascomycete Phenotype Ontology](https://github.com/obophenotype/ascomycete-phenotype-ontology) (APO) | Stacia Engel | Alliance of Genome Resources | IN | 
