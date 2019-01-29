@@ -20,6 +20,8 @@ While EQ patterns are now wide-spread in the phenotype community, their developm
 | [Plant Trait Ontology](https://github.com/Planteome/plant-trait-ontology) (TO) | Laurel Cooper*, Marie-Angélique Laporte, Pankaj Jaiswal | Planteome, Bioversity | IN | 
 | [Ascomycete Phenotype Ontology](https://github.com/obophenotype/ascomycete-phenotype-ontology) (APO) | Stacia Engel | Alliance of Genome Resources | IN | 
 | [Phenoscape Knowledge Base](https://github.com/phenoscape) | Jim Balhoff, W. Dahdul | Phenoscape | IN | 
+| [Dictyostelium discoideum phenotype ontology (DDPHENO)](https://github.com/dictyBase/migration-data/tree/master/ontologies) | Petra Fey | dictyBase | IN |
+
 
 # Joining
 
