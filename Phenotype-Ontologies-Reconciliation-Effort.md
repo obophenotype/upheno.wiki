@@ -10,19 +10,19 @@ Our [whitepaper (and workshop report)](https://zenodo.org/record/2382757) outlin
 
 | Ontology | People | Involved Groups | Status |
 |----------|--------|-----------------|-----------------|
-| [Zebrafish Phenotype Ontology](https://github.com/obophenotype/zebrafish-phenotype-ontology) (ZP) |  Yvonne Bradford | ZFIN | IN |
-| [Xenopus Phenotype Ontology](https://github.com/obophenotype/xenopus-phenotype-ontology) (XPO) |  Erik Segerdell | XenBase | IN | 
+| [Ascomycete Phenotype Ontology](https://github.com/obophenotype/ascomycete-phenotype-ontology) (APO) | Stacia Engel | Alliance of Genome Resources | IN | 
+| [C. elegans Phenotype Ontology](https://github.com/obophenotype/c-elegans-phenotype-ontology) (WBPheno) |  Chris Grove | WormBase | IN | 
+| [Cellular Microscopy Phenotype Ontology](https://github.com/EBISPOT/CMPO) (CMPO) | Simon Jupp | Samples, Phenotypes and Ontologies, EMBL-EBI | IN | 
+| [Dictyostelium discoideum phenotype ontology](https://github.com/dictyBase/migration-data/tree/master/ontologies) (DDPHENO) | Petra Fey | dictyBase | IN |
+| [Drosophila Phenotype Ontology](https://github.com/FlyBase/flybase-controlled-vocabulary) (DPO) | David Osumi-Sutherland, Clare Pilgrim | FlyBase | IN | 
+| [Fission Yeast Phenotype Ontology](https://github.com/pombase/fypo) (FYPO) | Midori A. Harris, Valerie Wood | PomBase | IN | 
 | [Human Phenotype Ontology](https://github.com/obophenotype/human-phenotype-ontology) (HP) |  Peter Robinson, Sebastian Koehler, Leigh Carmody | Monarch Initiative | IN | 
 | [Mammalian Phenotype Ontology](https://github.com/obophenotype/mammalian-phenotype-ontology) (MP) |  Sue Bello | Alliance of Genome Resources | IN | 
-| [C. elegans Phenotype Ontology](https://github.com/obophenotype/c-elegans-phenotype-ontology) (WBPheno) |  Chris Grove | WormBase | IN | 
-| [Drosophila Phenotype Ontology](https://github.com/FlyBase/flybase-controlled-vocabulary) (DPO) | David Osumi-Sutherland, Clare Pilgrim | FlyBase | IN | 
-| [Cellular Microscopy Phenotype Ontology](https://github.com/EBISPOT/CMPO) (CMPO) | Simon Jupp | Samples, Phenotypes and Ontologies, EMBL-EBI | IN | 
-| [Planarian Phenotype Ontology](https://github.com/obophenotype/planarian-phenotype-ontology) (PLANP) | Sofia Robb | Stowers Institute for Medical Research | IN | 
-| [Fission Yeast Phenotype Ontology](https://github.com/pombase/fypo) (FYPO) | Midori A. Harris, Valerie Wood | PomBase | IN | 
-| [Plant Trait Ontology](https://github.com/Planteome/plant-trait-ontology) (TO) | Laurel Cooper*, Marie-Angélique Laporte, Pankaj Jaiswal | Planteome, Bioversity | IN | 
-| [Ascomycete Phenotype Ontology](https://github.com/obophenotype/ascomycete-phenotype-ontology) (APO) | Stacia Engel | Alliance of Genome Resources | IN | 
 | [Phenoscape Knowledge Base](https://github.com/phenoscape) | Jim Balhoff, W. Dahdul | Phenoscape | IN | 
-| [Dictyostelium discoideum phenotype ontology](https://github.com/dictyBase/migration-data/tree/master/ontologies) (DDPHENO) | Petra Fey | dictyBase | IN |
+| [Planarian Phenotype Ontology](https://github.com/obophenotype/planarian-phenotype-ontology) (PLANP) | Sofia Robb | Stowers Institute for Medical Research | IN | 
+| [Plant Trait Ontology](https://github.com/Planteome/plant-trait-ontology) (TO) | Laurel Cooper*, Marie-Angélique Laporte, Pankaj Jaiswal | Planteome, Bioversity | IN | 
+| [Xenopus Phenotype Ontology](https://github.com/obophenotype/xenopus-phenotype-ontology) (XPO) |  Erik Segerdell | XenBase | IN | 
+| [Zebrafish Phenotype Ontology](https://github.com/obophenotype/zebrafish-phenotype-ontology) (ZP) |  Yvonne Bradford | ZFIN | IN |
 
 
 # Joining
