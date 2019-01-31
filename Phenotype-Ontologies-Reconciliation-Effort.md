@@ -10,7 +10,7 @@ Our [whitepaper (and workshop report)](https://zenodo.org/record/2382757) outlin
 
 | Ontology | People | Involved Groups | Status |
 |----------|--------|-----------------|-----------------|
-| [Ascomycete Phenotype Ontology](https://github.com/obophenotype/ascomycete-phenotype-ontology) (APO) | Stacia Engel | Alliance of Genome Resources | IN | 
+| [Ascomycete Phenotype Ontology](https://github.com/obophenotype/ascomycete-phenotype-ontology) (APO) | Stacia Engel | Alliance of Genome Resources, Saccharomyces Genome Database | IN | 
 | [C. elegans Phenotype Ontology](https://github.com/obophenotype/c-elegans-phenotype-ontology) (WBPheno) |  Chris Grove | WormBase | IN | 
 | [Cellular Microscopy Phenotype Ontology](https://github.com/EBISPOT/CMPO) (CMPO) | Simon Jupp | Samples, Phenotypes and Ontologies, EMBL-EBI | IN | 
 | [Dictyostelium discoideum phenotype ontology](https://github.com/dictyBase/migration-data/tree/master/ontologies) (DDPHENO) | Petra Fey | dictyBase | IN |
