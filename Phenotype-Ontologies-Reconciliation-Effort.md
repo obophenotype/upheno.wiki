@@ -17,7 +17,7 @@ Our [whitepaper (and workshop report)](https://zenodo.org/record/2382757) outlin
 | [Drosophila Phenotype Ontology](https://github.com/FlyBase/flybase-controlled-vocabulary) (DPO) | David Osumi-Sutherland, Clare Pilgrim | FlyBase | IN | 
 | [Fission Yeast Phenotype Ontology](https://github.com/pombase/fypo) (FYPO) | Midori A. Harris, Valerie Wood | PomBase | IN | 
 | [Human Phenotype Ontology](https://github.com/obophenotype/human-phenotype-ontology) (HP) |  Peter Robinson, Sebastian Koehler, Leigh Carmody | Monarch Initiative | IN | 
-| [Mammalian Phenotype Ontology](https://github.com/obophenotype/mammalian-phenotype-ontology) (MP) |  Sue Bello | Alliance of Genome Resources | IN | 
+| [Mammalian Phenotype Ontology](https://github.com/obophenotype/mammalian-phenotype-ontology) (MP) |  Sue Bello, Anna Anagnostopoulos | Alliance of Genome Resources | IN | 
 | [Phenoscape Knowledge Base](https://github.com/phenoscape) | Jim Balhoff, W. Dahdul | Phenoscape | IN | 
 | [PHI-base Phenotype Ontology](https://github.com/PHI-base/phipo) (PHIPO) | Alayne Cuzick | PHI-base | IN | 
 | [Planarian Phenotype Ontology](https://github.com/obophenotype/planarian-phenotype-ontology) (PLANP) | Sofia Robb | Stowers Institute for Medical Research | IN | 
