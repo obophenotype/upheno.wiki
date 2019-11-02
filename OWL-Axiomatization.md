@@ -1,5 +1,3 @@
-1.  summary Description of OWL axiomatization of phenotypes
-
 Introduction
 ============
 
@@ -18,7 +16,7 @@ Biology 11 (1)
 The essence of the axiomatization is that a subset of phenotypes are
 assigned equivalence axioms to a class expression whose signature
 includes a [PATO] class (the Quality, or "Q") and one or more classes
-from OBO library ontologies (the Entity, or "E").
+from OBO library ontologies (the Entity, or "E"), such as biological processes or anatomical entities.
 
 Phenotype Model
 ===============
@@ -39,16 +37,12 @@ PATO hierarchy
 Modeling Patterns
 =================
 
-The modeling patterns we use are described on the PATO wiki:
-
-<http://obofoundry.org/wiki/index.php/PATO:XP_Best_Practice>
-
-TODO - update this documentation / bring it over here
+The modeling patterns we use can be found [here](https://github.com/obophenotype/upheno/tree/master/src/patterns/dosdp-dev) and [here](https://github.com/obophenotype/upheno/tree/master/src/patterns/dosdp-patterns).
 
 Alternate models
 ================
 
-The existing model we use is not set in stone. A number of other
+A number of other
 promising models have been proposed, such as the 'phene' model, as
 described in:
 
