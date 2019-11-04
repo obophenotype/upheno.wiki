@@ -1,15 +1,38 @@
-1. When adding a new term to a phenotype ontology (MP, HP, WBP, DPO, etc), consider whether it is possible to define an EQ for the term.
-2. Check the [public directory of patterns](https://github.com/obophenotype/upheno/tree/master/src/patterns/dosdp-patterns) and the [development branch](https://github.com/obophenotype/upheno/tree/master/src/patterns/dosdp-dev). Is there a suitable pattern for your term? Search the page (command+F, ctrl+F) for possible matches.
-3. If **no suitable pattern is found**, create an [issue](https://github.com/obophenotype/upheno/issues) which is called "Need new pattern for X", where X summarises your case. Tag the issue with `dosdp-patterns`. In the main text of the issue, provide two or three examples of what you need. *If you want (if there is no suitable pattern), continue now to edit your EQ in the way you want in your ontologies edit file, e.g. in Protege. Copy the url of the new pattern-issue into your commit message.* The reason to proceed like this is that it may take a few weeks before the community has agreed on a pattern to use; Waiting for a pattern should not impair general progress in adding EQs. Alternatively, you can wait until the pattern is created and proceed to the next step.
-4. If a suitable pattern is found, copy its purl (e.g. http://purl.obolibrary.org/obo/upheno/patterns-dev/abnormalBehavior.yaml) into the file called `external.txt` in your repository (src/patterns/dosdp-patterns/external.txt). *Make sure external.txt does not mention the same pattern twice.* 
-5. Unless it already exists, create a tsv file in your pattern directory (usually src/patterns/data/default or src/patterns/data/manual) that *has the same name as the pattern, but the tsv file extension* (e.g. `abnormalBehavior.tsv`). This tsv file must always have a column called `defined_class` which has the PURLS or CURIEs of your ontologies terms, such as `HP:00000111`. Furthermore, the tsv file must have at least one column for each `var:` entry mentioned by the pattern (open it, and inspect the `var:` section). This is usually one of the following: `biological_process`, `anatomical_entity`, `cellular_component`, `chemical_entity`, or `location`. The tsv file can have any other columns if desired; DOSDP will ignore most of them (unless they end on `_name` or `_description`).
-6. Now, add a row to your tsv file with the desired information. Here is an example:
+This is a standard operating procedure (SOP) for creating **entity&ndash;quality (EQ) definitions**. An EQ definition contains a reference to an entity (E) and a quality (Q). The _entity_ can be an actual material entity (such as an eye), or an abstract entity (such as a biological process). The _quality_ defines a characteristic or trait, such as 'size', 'shape', 'length', and so on. (See the [2018 POTATO Workshop report](https://zenodo.org/record/2382757#.XcAZAlz7RPZ) for more details)
 
-| defined_class | biological_process | biological_process_label | anatomical_entity | anatomical_entity_label |
-| -- | -- | -- | -- | -- |
-| MP:0000001 | GOX:0000001 | fictional process | UBERX:0000001 | fictional anatomical entity |
+## Steps for adding an EQ definition
 
-7. Commit the tsv file to your branch. The most likely reasons for failing QC after adding a DOSDP tsv are: 
+1. When adding a new term to a phenotype ontology (MP, HP, WBP, DPO, etc.), you should consider whether it is possible to 
+also define an EQ definition for that term.
 
-- You have not specified the correct column names according to the `vars:` section in the pattern.
-- You have used the forgotten `tabs` in the right places, or your file is not a valid tsv file
+2. **Check the [public directory of patterns](https://github.com/obophenotype/upheno/tree/master/src/patterns/dosdp-patterns) and the [development branch](https://github.com/obophenotype/upheno/tree/master/src/patterns/dosdp-dev) to see if there a suitable pattern for your term.** Search the page (command+F, ctrl+F) for possible matches.
+
+3. **If you cannot find a suitable pattern**, [open a new issue](https://github.com/obophenotype/upheno/issues/new), and title it something like "Need new pattern for _X_", where _X_ is a summary of your term (or your use case). Tag the issue with `dosdp-patterns`. In the main text of the issue, provide two or three examples of why you need the pattern.
+
+   * If the response to your issue confirms that no suitable pattern exists, you may continue to develop your EQ definition and use it in your ontology edit file (e.g. by using Protege). Make sure to provide the URL of the pattern request issue (from GitHub) in your commit message when you create the pattern.
+	 
+	 (The reason to proceed like this is that it may take a few weeks before the community has agreed on a pattern to use, and waiting for a pattern should not impair your progress in adding EQ definitions. Alternatively, you can choose to wait until the pattern is created before proceeding to the next step.)
+
+4. **If you do find a suitable pattern**, copy its PURL (e.g. http://purl.obolibrary.org/obo/upheno/patterns-dev/abnormalBehavior.yaml) into the file called `external.txt` in your ontology repository (src/patterns/dosdp-patterns/external.txt). Make sure `external.txt` does not already contain the PURL for your chosen pattern, and make sure that no PURL appears more than once.
+
+5. Unless it already exists, **create a TSV file in your pattern directory** (usually src/patterns/data/default or src/patterns/data/manual) that has the same name as the pattern, followed by the `.tsv` file extension (e.g. `abnormalBehavior.tsv`). This TSV file must have the following columns:
+
+   * the `defined_class` column, which contains the PURLS or CURIEs of your ontology terms, such as `HP:00000111`;
+	 
+   * at least one column for each entry in the list of `vars` in your chosen pattern's YAML file. Common entries in the `vars` list include `biological_process`, `anatomical_entity`, `cellular_component`, `chemical_entity`, and `location`. The TSV file can have any other columns if required; DOSDP will ignore them unless they end with `_name` or `_description`.
+
+6. For each ontology term to which your EQ definition should apply, **add rows in your TSV file with the relevant information.** Here is an example:
+
+   | defined_class | biological_process | biological_process_label | anatomical_entity | anatomical_entity_label |
+   | -- | -- | -- | -- | -- |
+   | MP:0000001 | GOX:0000001 | fictional process | UBERX:0000001 | fictional anatomical entity |
+
+   Note that the columns ending in `_label` are optional, but recommended: they provide a helpful explanation of what concept the term ID refers to. It can be difficult to make sense of a pattern when these term labels are not included, since term IDs alone contain no meaningful information.
+
+7. **Commit the TSV file** to your branch.
+
+   Note that if the TSV file fails its quality control (QC) checks, the most likely reasons for this are: 
+
+   * you have not specified the correct column names according to the `vars` section in the YAML pattern file; or
+
+   * your TSV file is not formatted correctly: for example, you have not used tab characters to separate the columns, or you placed tab characters in the wrong places, etc.
