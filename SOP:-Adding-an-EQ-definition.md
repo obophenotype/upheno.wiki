@@ -13,7 +13,9 @@ also define an EQ definition for that term.
 	 
 	 (The reason to proceed like this is that it may take a few weeks before the community has agreed on a pattern to use, and waiting for a pattern should not impair your progress in adding EQ definitions. Alternatively, you can choose to wait until the pattern is created before proceeding to the next step.)
 
-4. **If you do find a suitable pattern**, copy its PURL (e.g. http://purl.obolibrary.org/obo/upheno/patterns-dev/abnormalBehavior.yaml) into the file called `external.txt` in your ontology repository (src/patterns/dosdp-patterns/external.txt). Make sure `external.txt` does not already contain the PURL for your chosen pattern, and make sure that no PURL appears more than once.
+4. **If you do find a suitable pattern**, copy its PURL (e.g. http://purl.obolibrary.org/obo/upheno/patterns-dev/abnormalBehavior.yaml) into the file called `external.txt` in your ontology repository (src/patterns/dosdp-patterns/external.txt).
+
+   * **Caution:** Make sure `external.txt` does not already contain the PURL for your chosen pattern. Also, make sure that the same PURL does not appear more than once in the file (there should be no duplicate PURLs).
 
 5. Unless it already exists, **create a TSV file in your pattern directory** (usually src/patterns/data/default or src/patterns/data/manual) that has the same name as the pattern, followed by the `.tsv` file extension (e.g. `abnormalBehavior.tsv`). This TSV file must have the following columns:
 
