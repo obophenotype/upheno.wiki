@@ -1,6 +1,6 @@
 Patternised logical definitions **must be edited only using the tsvs** located in `src/patterns/data/*/*.tsv` e.g. `src/patterns/data/abnormalAnatomicalEntity.tsv`. There are two rough scenarios of interest: (1) changing a definitions' variables (for example from when GO process to another) and (2) moving an EQ to a different pattern. Note that scenario (2) should happen only very, very rarely, and if it does, usually as a consequence to discussions in the [Phenotype Ontology Reconciliation Effort](https://github.com/obophenotype/upheno/wiki/Phenotype-Ontologies-Reconciliation-Effort). 
 
-Examples:
+# Examples:
 
 ## Scenario 1: Changing a definitions' variables.
 
@@ -33,7 +33,7 @@ If `src/patterns/data/default/abnormalBiologicalProcess.tsv` does not exist, fol
 
 The important thing here is to make sure that different patterns **have differently named, and ordered, columns**. So it is very important that you make sure that all the values of the moved definition are in the right columns.
 
-## Re-building src/patterns/definitions.owl
+# Re-building src/patterns/definitions.owl
 
 If it is vital to update the definitions immediately, you move on to rebuild definitions:
 
