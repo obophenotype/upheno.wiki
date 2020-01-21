@@ -11,19 +11,19 @@ Our [whitepaper (and workshop report)](https://zenodo.org/record/2382757) outlin
 | Ontology | People | Involved Groups | Status |
 |----------|--------|-----------------|-----------------|
 | [Ascomycete Phenotype Ontology](https://github.com/obophenotype/ascomycete-phenotype-ontology) (APO) | Stacia Engel | Alliance of Genome Resources, Saccharomyces Genome Database | IN | 
-| [C. elegans Phenotype Ontology](https://github.com/obophenotype/c-elegans-phenotype-ontology) (WBPheno) |  Chris Grove | WormBase | IN | 
+| [C. elegans Phenotype Ontology](https://github.com/obophenotype/c-elegans-phenotype-ontology) (WBPheno) |  Chris Grove | Alliance of Genome Resources, WormBase | IN | 
 | [Cellular Microscopy Phenotype Ontology](https://github.com/EBISPOT/CMPO) (CMPO) | Simon Jupp | Samples, Phenotypes and Ontologies, EMBL-EBI | IN | 
 | [Dictyostelium discoideum phenotype ontology](https://github.com/dictyBase/migration-data/tree/master/ontologies) (DDPHENO) | Petra Fey | dictyBase | IN |
 | [Drosophila Phenotype Ontology](https://github.com/FlyBase/flybase-controlled-vocabulary) (DPO) | David Osumi-Sutherland, Clare Pilgrim | FlyBase | IN | 
 | [Fission Yeast Phenotype Ontology](https://github.com/pombase/fypo) (FYPO) | Midori A. Harris, Valerie Wood | PomBase | IN | 
 | [Human Phenotype Ontology](https://github.com/obophenotype/human-phenotype-ontology) (HP) |  Peter Robinson, Sebastian Koehler, Leigh Carmody, Nicole Vasilevsky | Monarch Initiative | IN | 
-| [Mammalian Phenotype Ontology](https://github.com/obophenotype/mammalian-phenotype-ontology) (MP) |  Sue Bello, Anna Anagnostopoulos | Alliance of Genome Resources | IN | 
+| [Mammalian Phenotype Ontology](https://github.com/obophenotype/mammalian-phenotype-ontology) (MP) |  Sue Bello, Anna Anagnostopoulos | Alliance of Genome Resources, MGI | IN | 
 | [Phenoscape Knowledge Base](https://github.com/phenoscape) | Jim Balhoff, W. Dahdul | Phenoscape | IN | 
 | [PHI-base Phenotype Ontology](https://github.com/PHI-base/phipo) (PHIPO) | Alayne Cuzick | PHI-base | IN | 
 | [Planarian Phenotype Ontology](https://github.com/obophenotype/planarian-phenotype-ontology) (PLANP) | Sofia Robb | Stowers Institute for Medical Research | IN | 
 | [Plant Trait Ontology](https://github.com/Planteome/plant-trait-ontology) (TO) | Laurel Cooper*, Marie-Angélique Laporte, Pankaj Jaiswal | Planteome, Bioversity | IN | 
 | [Xenopus Phenotype Ontology](https://github.com/obophenotype/xenopus-phenotype-ontology) (XPO) |  Erik Segerdell | XenBase | IN | 
-| [Zebrafish Phenotype Ontology](https://github.com/obophenotype/zebrafish-phenotype-ontology) (ZP) |  Yvonne Bradford | ZFIN | IN |
+| [Zebrafish Phenotype Ontology](https://github.com/obophenotype/zebrafish-phenotype-ontology) (ZP) |  Yvonne Bradford |Alliance of Genome Resources, ZFIN | IN |
 
 
 # Joining
