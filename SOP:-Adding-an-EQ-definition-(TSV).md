@@ -1,5 +1,3 @@
-# This SOP is currently OBSOLETE
-
 This is a standard operating procedure (SOP) for creating **entity&ndash;quality (EQ) definitions**. An EQ definition contains a reference to an entity (E) and a quality (Q). The _entity_ can be an actual material entity (such as an eye), or an abstract entity (such as a biological process). The _quality_ defines a characteristic or trait, such as 'size', 'shape', 'length', and so on. (See the [2018 POTATO Workshop report](https://zenodo.org/record/2382757#.XcAZAlz7RPZ) for more details)
 
 ## Steps for adding an EQ definition
