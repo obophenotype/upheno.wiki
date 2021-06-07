@@ -22,6 +22,7 @@ Our [whitepaper (and workshop report)](https://zenodo.org/record/2382757) outlin
 | [PHI-base Phenotype Ontology](https://github.com/PHI-base/phipo) (PHIPO) | Alayne Cuzick | PHI-base | IN | 
 | [Planarian Phenotype Ontology](https://github.com/obophenotype/planarian-phenotype-ontology) (PLANP) | Sofia Robb | Stowers Institute for Medical Research | IN | 
 | [Plant Trait Ontology](https://github.com/Planteome/plant-trait-ontology) (TO) | Laurel Cooper*, Marie-Angélique Laporte, Pankaj Jaiswal | Planteome, Bioversity | IN | 
+| [FuTRES Ontology of Vertebrate Traits](https://github.com/futres/fovt) | Meghan Balk, Ramona Walls | FuTRES | IN |
 | [Xenopus Phenotype Ontology](https://github.com/obophenotype/xenopus-phenotype-ontology) (XPO) |  Erik Segerdell | XenBase | IN | 
 | [Zebrafish Phenotype Ontology](https://github.com/obophenotype/zebrafish-phenotype-ontology) (ZP) |  Yvonne Bradford |Alliance of Genome Resources, ZFIN | IN |
 
